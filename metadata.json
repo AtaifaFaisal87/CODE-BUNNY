@@ -1,0 +1,6 @@
+{
+  "name": "CodeBunny",
+  "description": "CodeBunny is a professional programming tutor that provides serious, academic code explanations with a friendly, cute aesthetic. 🐰📚",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
